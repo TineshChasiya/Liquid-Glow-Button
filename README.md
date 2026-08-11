@@ -39,7 +39,7 @@ Liquid-Glow-Button/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Liquid-Glow-Button.git
+git clone https://github.com/TineshChasiya/Liquid-Glow-Button.git
 ```
 
 2. Open the project folder.
@@ -231,4 +231,3 @@ This project is free to use for learning and personal projects.
 ---
 
 **Built with ❤️ using HTML & CSS**
-~
